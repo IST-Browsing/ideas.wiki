@@ -7,6 +7,13 @@
 
 Pioneering paper on Entity Linking for Wikipedia dataset.
 
+### Learning to link with wikipedia
+* David Milne, Ian H. Witten
+* CIKM '08 Proceedings of the 17th ACM conference on Information and knowledge management, Pages 509-518, Napa Valley, California, USA — October 26 - 30, 2008
+* http://dl.acm.org/citation.cfm?id=1458150
+
+Machine learning methods for entity linking (improved version of Wikify)?
+
 ### Entity Linking meets Word Sense Disambiguation: A Unified Approach
   * Andrea Moro, Alessandro Raganato, Roberto Navigli
   * Transactions of the Association for Computational Linguistics, 2 (2014) 231–244
