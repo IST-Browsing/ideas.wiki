@@ -18,4 +18,5 @@ DBpedia Spotlightの実装手法に関する提案。
 
 ## Tools
 
-* [DBpedia Spotlight](http://www.dbpedia-spotlight.org/)
+* [DBpedia Spotlight](http://www.dbpedia-spotlight.org/) - Concept recognition/extraction
+* [Exhibit3](http://www.simile-widgets.org/exhibit3/) - Facet navigation framework with visualization. See also previous version: [Exhibit2](http://www.simile-widgets.org/exhibit2/)
