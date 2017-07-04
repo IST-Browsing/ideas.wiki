@@ -1,0 +1,21 @@
+## Publications (with commentary)
+
+
+
+
+* Improving efficiency and accuracy in multilingual entity extraction
+  * Joachim Daiber, Max Jakob, Pablo N. Mendes
+  * I-SEMANTICS '13 Proceedings of the 9th International Conference on Semantic Systems, p.121-124, Graz, Austria — September 04 - 06, 2013 
+  * http://dl.acm.org/citation.cfm?id=2506198
+
+DBpedia Spotlightの実装手法に関する提案。
+関連して、以下も：
+
+* DBpedia spotlight: shedding light on the web of documents
+  * Pablo N. Mendes, Max Jakob, Andrés García-Silva, Christian Bizer	
+  * I-Semantics '11 Proceedings of the 7th International Conference on Semantic Systems, p. 1-8, Graz, Austria — September 07 - 09, 2011
+  * http://dl.acm.org/citation.cfm?id=2063519
+
+## Tools
+
+* [DBpedia Spotlight](http://www.dbpedia-spotlight.org/)
