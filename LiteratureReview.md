@@ -35,6 +35,11 @@ along with early proposal paper:
   * I-Semantics '11 Proceedings of the 7th International Conference on Semantic Systems, p. 1-8, Graz, Austria — September 07 - 09, 2011
   * http://dl.acm.org/citation.cfm?id=2063519
 
+### Telling How to Narrow it Down: Browsing Path Recommendation for Exploratory Search
+* Mostafa Dehghani, Glorianna Jagfeld, Hosein Azarbonyad, Alex Olieman, Jaap Kamps, Maarten Marx	
+* CHIIR '17 Proceedings of the 2017 Conference on Conference Human Information Interaction and Retrieval, Pages 369-372, Oslo, Norway — March 07 - 11, 2017 
+* http://dl.acm.org/citation.cfm?id=3022155
+
 ## Survey articles
 
 ### Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions
