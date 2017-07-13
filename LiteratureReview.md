@@ -35,6 +35,13 @@ along with early proposal paper:
   * I-Semantics '11 Proceedings of the 7th International Conference on Semantic Systems, p. 1-8, Graz, Austria — September 07 - 09, 2011
   * http://dl.acm.org/citation.cfm?id=2063519
 
+## Survey articles
+
+### Entity Linking with a Knowledge Base: Issues, Techniques, and Solutions
+  * Wei Shen,  Jianyong Wang,  Jiawei Han
+  * IEEE Transactions on Knowledge and Data Engineering ( Volume: 27, Issue: 2, Feb. 1 2015 )
+  * https://doi.org/10.1109/TKDE.2014.2327028
+
 ## Tools
 
 * [DBpedia Spotlight](http://www.dbpedia-spotlight.org/) - Concept recognition/extraction
